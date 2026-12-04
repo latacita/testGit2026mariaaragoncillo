@@ -1,8 +1,15 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Fernández Aragoncillo, María):                           %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+ 01    clone <url del repo>
+ 02    branch DatosPersonales
+       checkout DatosPersonales
+ 03    **editamos DatosPrueba**
+ 04    **editamos la bitacora**
+ 05    git add .
+       git commit -m "Paso 05"
