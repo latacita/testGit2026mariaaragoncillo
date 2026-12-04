@@ -34,4 +34,10 @@
        **editamos la bitácora**
        add .
        commit -m "Paso 16"
+ 17    checkout master
+ 18    merge Herramientas           Al haber una nueva versión de master, necesariamente el merge es recursivo. Surgen conflictos al intentar fusionar que tendremos que resolver manualmente. Una vez modificada la bitácora, hacemos un commit para confirmar los cambios y que se pueda realizar finalmente el merge.
+ 19    merge DatosPersonal          De nuevo, la fusión será recursiva por las mismas razones que antes y también van a surgir conflictos que tendremos que resolver para terminar de fusionar las ramas.
+ 20    **editamos la bitácora**
+       add .
+       commit -m "Paso 20"
        
