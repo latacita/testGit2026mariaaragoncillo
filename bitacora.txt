@@ -6,3 +6,12 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+ 05    add .
+       commit -m "Paso 05"
+ 06    log master               Miramos el historial el master para obtener el hash del commit desde el que se creó la rama DatosPersonales
+       checkout <hash del commit>
+ 07    branch Herramientas
+       checkout Herramientas
+ 08    **creamos y editamos herramientas.txt**
+ 09    add .
+       commit -m "Paso 09"
