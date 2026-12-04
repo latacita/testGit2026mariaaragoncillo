@@ -11,8 +11,6 @@
        checkout DatosPersonales
  03    **editamos DatosPrueba**
  04    **editamos la bitacora**
- 05    git add .
-       git commit -m "Paso 05"
  05    add .
        commit -m "Paso 05"
  06    log master                   Miramos el historial el master para obtener el hash del commit desde el que se creó la rama DatosPersonales
@@ -40,4 +38,13 @@
  20    **editamos la bitácora**
        add .
        commit -m "Paso 20"
+ 21    tag "FusionTerminada"
+ 22    push origin master --tags    De primeras, no vamos a poder realizar el push ya que hay una nueva versión de master en remoto, por lo que tendremos que traérnosla antes.
+       pull origin master           Surgen conflictos en datosPrueba.txt. Deberemos solucionarlos manualmente, y una vez hecho esto, hacemos el add y el commit para confirmar los cambios y que se pueda realizar el merge.
+       push origin master --tags
+ 23    **editamos la bitácora**
+       add .
+       commit -m "Paso 23"
+       push origin master
+
        
