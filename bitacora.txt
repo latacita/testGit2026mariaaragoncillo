@@ -6,6 +6,15 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+ 05    add .
+       commit -m "Paso 05"
+ 06    log master                   Miramos el historial el master para obtener el hash del commit desde el que se creó la rama DatosPersonales
+       checkout <hash del commit>
+ 07    branch Herramientas
+       checkout Herramientas
+ 08    **creamos y editamos herramientas.txt**
+ 09    add .
+       commit -m "Paso 09"
  10    **editamos herramientas.txt"
  11    stash                        Guardamos los cambios sin confirmar en el stash para limpiar el directorio y no arrastrarlos a la otra rama.
        checkout master
@@ -13,3 +22,9 @@
  13    Ambas fusiones podrían realizarse por fast-forward ya que no existen nuevas versiones de la rama master desde que creamos las dos ramas, es decir que los historiales no divergen.
  14    add .
        commit -m "Paso 14"
+ 15    checkout Herramientas
+ 16    stash apply                  Recuperamos los cambios pendientes
+       **editamos la bitácora**
+       add .
+       commit -m "Paso 16"
+       
